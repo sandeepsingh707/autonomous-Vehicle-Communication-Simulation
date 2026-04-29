@@ -1,0 +1,23 @@
+{
+  "random_seed": 7,
+  "simulation_time": 30,
+  "time_step": 1.0,
+  "vehicle_count": 20,
+  "area_size": 800,
+  "communication_range": 260,
+  "rsu_count": 2,
+  "noise_level": 0.08,
+  "transport_mode": "fast",
+  "routing_mode": "delay_aware",
+  "bandwidth_mbps": 8,
+  "base_processing_delay_ms": 2,
+  "retransmission_timeout_ms": 80,
+  "max_retries": 2,
+  "results_dir": "results",
+  "log_events": true,
+  "message_rates": {
+    "collision_warning": 0.18,
+    "position_update": 0.55,
+    "infotainment": 0.2
+  }
+}
