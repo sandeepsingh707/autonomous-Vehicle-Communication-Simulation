@@ -1,2 +1,0 @@
-messages,delivered,lost,avg_delay_ms,packet_loss_rate,delivery_success_rate,deadline_miss_rate,throughput_kbps,critical_messages,critical_on_time,safety_score,run_name,vehicle_count,noise_level,transport_mode,routing_mode
-589,479,110,6.706,0.1868,0.8132,0.0,54.491,132,128,0.9697,single,20,0.08,fast,delay_aware
